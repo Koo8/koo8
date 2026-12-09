@@ -1,7 +1,7 @@
 ## Hi there 👋
-
+<!--
 - 🔭 I’m currently working on [RankTop DFW](https://www.ranktopindfw.com)
-  <!--
+  
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
